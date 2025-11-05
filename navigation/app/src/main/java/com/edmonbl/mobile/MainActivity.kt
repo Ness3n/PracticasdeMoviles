@@ -27,8 +27,8 @@ import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.tooling.preview.Preview
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
-import com.edmonbl.mobile.presentation.navManager.NavManager
-import com.edmonbl.mobile.ui.theme.MobileTheme
+import com.nes.mobile.presentation.navManager.NavManager
+import com.nes.mobile.ui.theme.MobileTheme
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
